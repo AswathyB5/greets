@@ -273,3 +273,31 @@ NOT TESTED: real MongoDB / admin login / browser (no database here). Checked: ev
 - templateTagger.js: "Enquire" buttons inside table cells (only <a>/<button> in a <td> are looked at, never the figures),
   "More in {category}:" (class mrel-head), and count lines ("{count} Models in Family", "{count} product ranges": the number is
   put in data-cms-vars per element). Beware when writing regexes in a shell heredoc: the backslashes get lost (\d became d).
+
+2026-11-30: SEO meta titles + descriptions from the client's spreadsheet.
+WHAT was done
+Every page has a <title> (the blue link in Google) and a meta description (the grey text under it). The client sent a table of
+"recommended" ones for 83 pages. They are now live in the files.
+HOW the site makes these tags (the key idea)
+1) Product, family and brand pages are NOT written by hand. build_pages.js generates them from the CATALOG data inside products.js.
+   Each brand / category / machine in CATALOG can have two optional fields: seo_title and seo_desc. If they are filled, build_pages.js
+   uses them; if empty it makes an automatic wording. (See build_pages.js: `m.seo_title || ...automatic...`.)
+   So the right place to change them is products.js, NOT the 190 html files (they would be overwritten at the next build).
+2) The 4 hand-made pages (home, contact, privacy, blog) are edited in place by admin-server/services/pageMeta.js (applyMeta).
+3) The 3 guide pages (pvd-coating-plant-india, vacuum-heat-treatment-furnace-india, medical-implant-cleaning-machine-india) are plain
+   html (a copy in blogs/ and one in its own folder), so their tags were replaced directly with a regex.
+STEPS
+a) Saved the client's recommended values as a list [url, title, description] (scratchpad seo.json).
+b) A small Node script read CATALOG with the admin helpers (productsJs.js readConst/replaceConst), built a map
+   url -> catalogue entry (brand = /bmi/, category = /bmi/gas-quenching/, machine = /bmi/<slug of name>/), and set seo_title/seo_desc.
+   76 catalogue entries matched, none left over. The same script handled the hand-made and guide pages.
+c) Ran `node build_pages.js` to regenerate every page + sitemap.xml. title, og:title, twitter:title and the description tags all
+   come from the same value, so they stay in sync.
+CHECK: all titles <= 60 characters and descriptions <= 160. Only meta tags + sitemap <lastmod> dates changed in the html.
+THINGS TO KNOW
+- Some recommended titles say "Greets Equipment India Ltd" / "Greets Equipment Ltd" / "Greets India". The company is Greets Equipment Pvt. Ltd.,
+  so "Ltd" is probably a mistake in the spreadsheet; ask the client. Fix = edit seo_title in Admin > Products, or products.js, then rebuild.
+- "Huasheng DA600PRO HFCVD Diamond Coating Machine for India!" has an exclamation mark; unusual for a title.
+- The old alias folders (e.g. /bmi/b8t/) also got the new tags; they have a canonical pointing to the main page.
+- If the admin panel's database holds its own copy of the catalogue, publishing from it could overwrite products.js: re-import first.
+RUN: node build_pages.js

@@ -277,7 +277,7 @@
       "country": "France",
       "site": "https://www.bmi-fours.com",
       "intro": "French designer & manufacturer since 1947 and specialist in vacuum for more than 50 years. Vacuum furnaces for hardening, brazing, tempering and thermochemical treatment, designed and built in France.",
-      "seo_title": "BMI vacuum heat treatment furnaces in India | Authorised Partner – Greets Equipment",
+      "seo_title": "Vacuum Heat Treatment Furnace India | BMI | Greets Equipment",
       "cats": [
         {
           "id": "gas-quenching",
@@ -443,7 +443,9 @@
                 "Reduced investment and operating costs",
                 "Very Large Furnace options",
                 "Titanium fuselage stress relieving"
-              ]
+              ],
+              "seo_title": "BMI Vacuum Brazing Furnace for Industry | Greets Equipment",
+              "seo_desc": "Explore BMI vacuum brazing furnaces in India for controlled heating and oxide-free joining of metal assemblies. Get guidance from Greets Equipment."
             },
             {
               "id": "vse8t",
@@ -612,7 +614,9 @@
                 "Treatment of massive loads and/or elongated parts",
                 "Perfect quenching uniformity and low distortion",
                 "Versatile furnace: large range of heat treatments available"
-              ]
+              ],
+              "seo_title": "BMI VSE8-T Vacuum Gas Quenching Furnace | Greets Equipment",
+              "seo_desc": "Explore the BMI VSE8-T bottom-loading vacuum gas quenching furnace in India for controlled heat treatment and hardening of tall or delicate parts."
             },
             {
               "id": "b8t",
@@ -748,7 +752,9 @@
                 "Rotating flow cooling",
                 "Perfect Quenching uniformity",
                 "Versatile furnace: large range of heat treatments available"
-              ]
+              ],
+              "seo_title": "BMI B8-T Vacuum Gas Quenching Furnace | Greets Equipment Ltd",
+              "seo_desc": "Explore the BMI B8-T front-loading vacuum gas quenching furnace in India for precision hardening and controlled cooling in high-throughput production."
             },
             {
               "id": "lab",
@@ -855,9 +861,13 @@
                 "Compact design",
                 "Reduced investment and operating costs allowing in-house heat treatment",
                 "Versatile furnace: large range of heat treatments available"
-              ]
+              ],
+              "seo_title": "BMI Compact Laboratory Furnace | Greets Equipment India",
+              "seo_desc": "Explore BMI compact laboratory vacuum furnaces in India for precise heat treatment, material testing and temperature control in process development."
             }
-          ]
+          ],
+          "seo_title": "BMI Gas Quenching Furnaces & Systems | Greets Equipment",
+          "seo_desc": "Explore BMI vacuum gas quenching furnaces in India for precision heat treatment and controlled high-pressure cooling in industrial manufacturing."
         },
         {
           "id": "oil-quenching",
@@ -1031,7 +1041,9 @@
                 "Quick & stable transfer to the oil bath",
                 "Oil bath parameters completely adjustable to suit the parts’ geometry & steel grade",
                 "Versatility & flexibility: large range of heat treatments available"
-              ]
+              ],
+              "seo_title": "BMI Horizontal Vacuum Oil Quenching Furnace | Greets India",
+              "seo_desc": "Explore BMI horizontal vacuum oil quenching furnaces in India for precision heat treatment and controlled hardening of parts in industrial production."
             },
             {
               "id": "oil-vertical",
@@ -1157,9 +1169,13 @@
                 "Quick & stable transfer to the oil bath",
                 "Oil bath parameters completely adjustable to suit the parts’ geometry & steel grade",
                 "Versatility & flexibility: large range of heat treatments available"
-              ]
+              ],
+              "seo_title": "BMI Vertical Vacuum Oil Quenching Furnace | Greets India",
+              "seo_desc": "Explore BMI vertical vacuum oil quenching furnaces in India for precision heat treatment and controlled hardening of long parts suspended vertically."
             }
-          ]
+          ],
+          "seo_title": "BMI Oil Quenching Systems | Greets Industrial Equipment",
+          "seo_desc": "Explore BMI vacuum oil quenching furnaces in India for heat treatment, uniform cooling and improved steel surface hardness in industrial applications."
         },
         {
           "id": "low-temperature",
@@ -1306,7 +1322,9 @@
                 "Reduced cycle times",
                 "Reduced investment and operating costs",
                 "Higher profitability than a retort furnace"
-              ]
+              ],
+              "seo_title": "BMI Vacuum Tempering Furnace | Greets Equipment India Ltd",
+              "seo_desc": "Explore BMI vacuum tempering furnaces in India for tools and dies made of hardened steel. Get uniform heating and clean surfaces during treatment."
             },
             {
               "id": "alu-brazing",
@@ -1428,9 +1446,13 @@
                 "Fully automated operation for optimal process control",
                 "Superior joint integrity and surface finish",
                 "No flux required, reducing contamination and post-process cleaning"
-              ]
+              ],
+              "seo_title": "BMI Aluminium Brazing Furnace | Greets Equipment India Ltd",
+              "seo_desc": "Explore BMI aluminium vacuum brazing furnaces in India for fluxless joining of heat exchangers, radiators and cold plates with controlled heating."
             }
-          ]
+          ],
+          "seo_title": "Low-temperature furnaces – BMI | Greets Equipment India",
+          "seo_desc": "Explore BMI low-temperature vacuum furnaces in India for precise heat treatment of industrial components, including tempering and aluminium brazing."
         },
         {
           "id": "thermochemical",
@@ -1483,7 +1505,9 @@
                 "Carbonitriding"
               ],
               "url": "https://www.bmi-fours.com/products/low-pressure-carburizing/",
-              "k": "lpc carburizing gears case hardening"
+              "k": "lpc carburizing gears case hardening",
+              "seo_title": "BMI ALLCARB Low-Pressure Carburizing | Greets Equipment",
+              "seo_desc": "Explore BMI ALLCARB low-pressure carburizing in India for vacuum case hardening of gears, transmission components and other precision steel parts."
             },
             {
               "id": "allnit",
@@ -1526,7 +1550,9 @@
                 "Surface hardening of tooling and precision parts"
               ],
               "url": "https://www.bmi-fours.com/products/low-pressure-nitriding/",
-              "k": "nitriding"
+              "k": "nitriding",
+              "seo_title": "BMI ALLNIT Low-Pressure Nitriding | Greets Equipment India",
+              "seo_desc": "Explore BMI ALLNIT low-pressure nitriding in India to improve surface hardness, wear resistance and fatigue resistance in steel parts and metal tools."
             },
             {
               "id": "plasma-nitriding",
@@ -1641,7 +1667,9 @@
                 "Fully automated operation for cycle consistency and reproducibility",
                 "Clean process, free from ammonia emissions",
                 "Good alternative to low-pressure nitriding (ALLNIT®) for certain industrial requirements"
-              ]
+              ],
+              "seo_title": "BMI Plasma Nitriding Furnace | Greets Equipment India Ltd",
+              "seo_desc": "Explore BMI plasma nitriding furnaces in India for ion nitriding of tools, dies and engineering parts with precise control of case depth and hardness."
             },
             {
               "id": "cool-plus",
@@ -1667,11 +1695,16 @@
                 "Wear resistance enhancement"
               ],
               "url": "https://www.bmi-fours.com/products/sub-zero/",
-              "k": "cryogenic deep cryo sub-zero"
+              "k": "cryogenic deep cryo sub-zero",
+              "seo_title": "BMI COOL PLUS Sub-Zero Treatment Furnace | Greets India",
+              "seo_desc": "Explore the BMI COOL PLUS sub-zero furnace in India for cryogenic treatment and better dimensional stability in hardened steel, bearings and tooling."
             }
-          ]
+          ],
+          "seo_title": "BMI Thermochemical Treatment Furnaces | Greets Equipment",
+          "seo_desc": "Explore BMI thermochemical treatment furnaces in India for low-pressure carburizing, nitriding and sub-zero processing. Contact Greets Equipment."
         }
-      ]
+      ],
+      "seo_desc": "Explore BMI vacuum furnaces in India for precision heat treatment, including hardening, brazing and tempering. Get guidance from Greets Equipment."
     },
     {
       "id": "novatec",
@@ -1710,7 +1743,7 @@
       "country": "Italy",
       "site": "https://novatec.it/en",
       "intro": "Industrial ultrasonic cleaning systems engineered, built and tested in Italy since 1993.",
-      "seo_title": "Novatec ultrasonic cleaning systems in India | Authorised Partner – Greets Equipment",
+      "seo_title": "Novatec Industrial Cleaning Equipment | Greets Equipment",
       "cats": [
         {
           "id": "pluritank",
@@ -1947,7 +1980,9 @@
               "k": "ultrasonic cleaning washing rinsing drying pluritank pvd pre-treatment sterilisation",
               "family": "PLURITANK",
               "family_desc": "Modular multi-tank ultrasonic cleaning line. Built from separate process modules - ultrasonic immersion or spray cleaning, cascade rinsing, hot air and vacuum drying - so the line is configured to the job. Configurable tank volume from 50 to 1,500 litres with up to 14 process stations. Stainless steel throughout, PLC and HMI control, automatic basket handling from 10 kg to 300 kg and above.",
-              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing."
+              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing.",
+              "seo_title": "Novatec PLURITANK Ultrasonic Cleaning Line | Greets India",
+              "seo_desc": "Explore the Novatec PLURITANK ultrasonic cleaning line in India for multi-stage cleaning of serial and large-format parts in industrial production."
             },
             {
               "id": "pre-pvd",
@@ -1991,7 +2026,9 @@
               "configNote": "Each PLURITANK line is built to the tank volume the job requires. The number in the PLURITANK name (50, 65, 80, 110, 140, 210, 1400, 1500 …) is the tank volume in litres — not a catalogue model number. Novatec do not publish a fixed model list; instead they configure the line from 50 to 1,500 litres per tank, with up to 14 process stations, to match the part size, basket weight and throughput. Contact Greets for a technical proposal tailored to your application.",
               "family": "PLURITANK",
               "family_desc": "Modular multi-tank ultrasonic cleaning line. Built from separate process modules - ultrasonic immersion or spray cleaning, cascade rinsing, hot air and vacuum drying - so the line is configured to the job. Up to 14 process stations. Stainless steel throughout, PLC and HMI control, automatic basket handling from 10 kg to 300 kg and above.",
-              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing."
+              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing.",
+              "seo_title": "Novatec PLURITANK PVD Pretreatment Line | Greets Equipment",
+              "seo_desc": "Explore the Novatec PLURITANK pretreatment line in India for staged cleaning of industrial components before PVD coating for consistent finishes."
             },
             {
               "id": "cleanroom",
@@ -2040,9 +2077,13 @@
               "configNote": "Each PLURITANK line is built to the tank volume the job requires. The number in the PLURITANK name is the tank volume in litres — not a catalogue model number. Novatec configure the line from 50 to 1,500 litres per tank, with up to 14 process stations, to match the part size, basket weight and throughput. Contact Greets for a technical proposal tailored to your application.",
               "family": "PLURITANK",
               "family_desc": "Modular multi-tank ultrasonic cleaning line. Built from separate process modules - ultrasonic immersion or spray cleaning, cascade rinsing, hot air and vacuum drying - so the line is configured to the job. Up to 14 process stations. Stainless steel throughout, PLC and HMI control, automatic basket handling from 10 kg to 300 kg and above.",
-              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing."
+              "typical_use": "Cleaning tools and components before PVD coating and other vacuum treatments. Final cleaning before sterilisation and packing.",
+              "seo_title": "Cleanroom cleaning line – Novatec | Greets Equipment India",
+              "seo_desc": "Explore the Novatec cleanroom line in India for low-particle precision cleaning of sensitive components in semiconductor and medical manufacturing."
             }
-          ]
+          ],
+          "seo_title": "Novatec PLURITANK Ultrasonic Cleaning Line, Greets Equipment",
+          "seo_desc": "Explore Novatec PLURITANK modular ultrasonic cleaning systems in India with up to 14 process stations for precision cleaning, rinsing and drying."
         },
         {
           "id": "2crd",
@@ -2062,8 +2103,8 @@
           "family": "2CRD",
           "photo": "nov_2crd",
           "photoAlt": "Novatec 2CRD single-chamber precision cleaning system",
-          "seo_title": "2CRD single-chamber vacuum cleaning - Novatec | Greets Equipment India",
-          "seo_desc": "Overview of the Novatec 2CRD series: single-chamber vacuum cleaning machines in static and rotating variants, custom up to 2CRD1700. Authorised dealer in India.",
+          "seo_title": "Novatec 2CRD Ultrasonic Cleaning System | Greets Equipment",
+          "seo_desc": "Explore the Novatec 2CRD vacuum cleaning range in India. Compare static and rotating configurations for cleaning and drying precision metal parts.",
           "name": "2CRD Series Single-chamber precision cleaning under vacuum",
           "sub": "8 standard variants (static & -ROT), custom to 2CRD1700",
           "desc": "One-chamber system for precision cleaning under vacuum. Cleaning, rinsing and drying all happen in a single chamber, fed from three filtered buffer tanks. Available static, or with rotation and tilting.",
@@ -2221,7 +2262,9 @@
               "k": "precision cleaning vacuum drying blind holes 2crd 2crd100 2crd200 2crd400 2crd800 rot rotation tilting implants polishing paste buffer tanks",
               "family": "2CRD",
               "family_desc": "One-chamber system for precision cleaning under vacuum. Cleaning, rinsing and drying all happen in a single chamber, fed from three filtered buffer tanks. Available static, or with rotation and tilting.",
-              "typical_use": "Blind and tapped holes, porous coated surfaces and complex geometries. Removing polishing pastes and oils."
+              "typical_use": "Blind and tapped holes, porous coated surfaces and complex geometries. Removing polishing pastes and oils.",
+              "seo_title": "Novatec 2CRD Vacuum Precision Cleaning System | Greets India",
+              "seo_desc": "Explore the Novatec 2CRD single-chamber system in India for precision cleaning, rinsing and vacuum drying of metal parts. Ask about configurations."
             }
           ]
         },
@@ -2274,7 +2317,9 @@
               "url": "https://novatec.it/en/products",
               "k": "ipc in-process cleaning implants orthopaedic pluritank manufacturing steps",
               "family_desc": "In-process cleaning removes oils, chips, particles and polishing pastes from implants between production steps.",
-              "typical_use": "Cleaning implants between grinding, blasting and polishing steps."
+              "typical_use": "Cleaning implants between grinding, blasting and polishing steps.",
+              "seo_title": "Novatec IPC In-Process Cleaning Systems | Greets Equipment",
+              "seo_desc": "Explore Novatec IPC in-process cleaning systems in India for removing contaminants from medical implants at key stages of precision manufacturing."
             },
             {
               "id": "fcps",
@@ -2314,7 +2359,9 @@
               "url": "https://novatec.it/en/products",
               "k": "fcs fcps final cleaning passivation cleanroom air lock implants sterilisation",
               "family_desc": "Automatic PLURITANK line unloading through an air lock straight into the cleanroom.",
-              "typical_use": "Final cleaning and passivation of orthopaedic implants before cleanroom packaging."
+              "typical_use": "Final cleaning and passivation of orthopaedic implants before cleanroom packaging.",
+              "seo_title": "Novatec FCS FCPS Final Cleaning and Passivation | Greets",
+              "seo_desc": "Explore Novatec FCS and FCPS systems in India for final cleaning and optional passivation of medical implant components before entering the cleanroom."
             },
             {
               "id": "fpi",
@@ -2351,7 +2398,9 @@
               "url": "https://novatec.it/en/products",
               "k": "fpi fluorescent penetrant inspection ndt cracks fatigue flaws implants pluritank",
               "family_desc": "Automatic line combining surface cleaning, preparation and fluorescent penetrant inspection.",
-              "typical_use": "Flaw and crack detection on medical implants and aerospace parts."
+              "typical_use": "Flaw and crack detection on medical implants and aerospace parts.",
+              "seo_title": "Novatec FPI Fluorescent Penetrant Inspection Line | Greets",
+              "seo_desc": "Explore the Novatec FPI fluorescent penetrant inspection line in India for component testing and detection of surface cracks during quality checks."
             },
             {
               "id": "qvs-brc",
@@ -2396,7 +2445,9 @@
               "url": "https://novatec.it/en/products",
               "k": "qvs brc quality verification basket return air lock conveyor medical implant line",
               "family_desc": "Quality verification stations, and basket return air lock conveyor. The modules that link a combined medical line together.",
-              "typical_use": "Part of a full automatic medical implant line."
+              "typical_use": "Part of a full automatic medical implant line.",
+              "seo_title": "Novatec QVS BRC Basket Return Conveyor | Greets Equipment",
+              "seo_desc": "Explore Novatec QVS quality verification and BRC basket return conveyors in India for automated handling in industrial medical implant cleaning lines."
             },
             {
               "id": "ep",
@@ -2432,7 +2483,9 @@
               "url": "https://novatec.it/en/products",
               "k": "electropolishing ep pluritank stainless titanium medical implants neutralisation",
               "family_desc": "An electropolishing line built on the PLURITANK platform, adding an electropolish tank plus neutralisation and recovery rinsing.",
-              "typical_use": "Stainless steel and titanium medical implants."
+              "typical_use": "Stainless steel and titanium medical implants.",
+              "seo_title": "Novatec Electropolishing Line EP | Greets Equipment India",
+              "seo_desc": "Explore the Novatec EP electropolishing line in India for smoother, cleaner metal surfaces and consistent finishing in medical implant production."
             },
             {
               "id": "combined",
@@ -2496,9 +2549,13 @@
               "url": "https://novatec.it/en/products",
               "k": "custom turnkey combined implants rfid qvs pfc brc cleanroom fcs fcps",
               "family_desc": "Full automatic turnkey medical implant cleaning plants built to customer User Requirement Specification, integrating basket loading, IPC, QVS, FCPS, PFC, and BRC with cleanroom air locks.",
-              "typical_use": "Turnkey automated plants for orthopaedic & medical implant manufacturing."
+              "typical_use": "Turnkey automated plants for orthopaedic & medical implant manufacturing.",
+              "seo_title": "Novatec Combined Turnkey Implant Lines | Greets Equipment",
+              "seo_desc": "Explore Novatec combined turnkey lines in India for automated, precision cleaning of medical implants and integration into manufacturing workflows."
             }
-          ]
+          ],
+          "seo_title": "Novatec Medical Implant Cleaning Machine in India | Greets",
+          "seo_desc": "Explore Novatec medical implant cleaning systems in India for precision cleaning, contamination removal and electropolishing in implant production."
         },
         {
           "id": "components",
@@ -2544,7 +2601,9 @@
               "k": "generators transducers ultrasonic components multi-frequency",
               "family": "Ultrasonic components",
               "family_desc": "Generators and transducers, including the PLT 60V two-chamber pressure-cycle unit. Multi-frequency ultrasonic groups.",
-              "typical_use": "Supplied with the lines, or separately."
+              "typical_use": "Supplied with the lines, or separately.",
+              "seo_title": "Novatec Ultrasonic Generators and Transducers | Greets India",
+              "seo_desc": "Explore Novatec ultrasonic generators and transducers in India for building, upgrading or configuring tanks used in precision industrial cleaning."
             },
             {
               "id": "plt60v",
@@ -2582,11 +2641,16 @@
               "k": "plt60v pressure cleaning internal channels two-chamber",
               "family": "Ultrasonic components",
               "family_desc": "Generators and transducers, including the PLT 60V two-chamber pressure-cycle unit. Multi-frequency ultrasonic groups.",
-              "typical_use": "Supplied with the lines, or separately."
+              "typical_use": "Supplied with the lines, or separately.",
+              "seo_title": "Novatec PLT 60V Pressure-Cycle Unit | Greets Equipment",
+              "seo_desc": "Explore the Novatec PLT 60V pressure-cycle unit in India for cleaning internal channels in precision parts. Get local support from Greets Equipment."
             }
-          ]
+          ],
+          "seo_title": "Novatec Components and PLT 60V | Greets Equipment India",
+          "seo_desc": "Explore Novatec ultrasonic generators, transducers and the PLT 60V pressure-cycle system in India for upgrades and precision industrial cleaning."
         }
-      ]
+      ],
+      "seo_desc": "Explore Novatec ultrasonic cleaning equipment for precision parts. Greets Equipment supplies industrial cleaning systems and local support in India."
     },
     {
       "id": "huasheng",
@@ -2620,7 +2684,7 @@
       "country": "China",
       "site": "https://www.hscoat.com",
       "intro": "PVD arc, HiPIMS, hybrid, ta-C DLC and HFCVD diamond coating equipment, plus complete turnkey coating plants.",
-      "seo_title": "Huasheng PVD coating machines in India | Authorised Partner – Greets Equipment",
+      "seo_title": "Huasheng PVD Coating Machines & Systems | Greets Equipment",
       "cats": [
         {
           "id": "pvd",
@@ -2631,7 +2695,7 @@
           "sub": "Arc, HiPIMS, hybrid and decorative",
           "desc": "Physical vapour deposition systems for hard, wear-resistant coatings on cutting tools, moulds and precision components.",
           "url": "https://www.hscoat.com/pvd-coating-equipment/",
-          "seo_title": "PVD coating equipment for cutting tools – Huasheng | Greets Equipment India",
+          "seo_title": "Huasheng PVD Coating Systems for Cutting Tools | Greets",
           "machines": [
             {
               "id": "gfour",
@@ -2711,7 +2775,9 @@
               "url": "https://www.hscoat.com/pvd-coating-equipment/",
               "k": "gfour hybrid pvd thick coatings inserts drills cutting tools 4th generation",
               "series_desc": "4th-generation hybrid coating platform with four targets, controllable plasma, adjustable square wave and ionisation rate. Coating thickness 0.5-30 µm.",
-              "typical_applications": "Indexable inserts, small cutting tools, applications needing thick coatings without re-sharpening."
+              "typical_applications": "Indexable inserts, small cutting tools, applications needing thick coatings without re-sharpening.",
+              "seo_title": "Huasheng GFour 4th Generation Hybrid Coating Machine India",
+              "seo_desc": "Explore Huasheng GFOUR fourth-generation hybrid PVD coating machine in India with four targets and controllable plasma for industrial applications."
             },
             {
               "id": "md200",
@@ -2818,7 +2884,9 @@
               "url": "https://www.hscoat.com/aip-coating-equipment/",
               "k": "md200 arc aip pvd tialn alcrn inserts drills",
               "series_desc": "Arc ion plating range for cutting tool production, using Huasheng's lateral etching and multi arc ion plating. Four sizes from MD200 up to MD1500.",
-              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch."
+              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch.",
+              "seo_title": "Huasheng MD200 Arc Coating Machine | Greets Equipment India",
+              "seo_desc": "Explore the Huasheng MD200 compact arc coater in India for precision PVD coating of cutting tools in small-batch production and regrinding shops."
             },
             {
               "id": "md500",
@@ -2926,7 +2994,9 @@
               "url": "https://www.hscoat.com/aip-coating-equipment/",
               "k": "md500 arc aip pvd inserts end mills cutting tools",
               "series_desc": "Arc ion plating range for cutting tool production, using Huasheng's lateral etching and multi arc ion plating. Four sizes from MD200 up to MD1500.",
-              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch."
+              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch.",
+              "seo_title": "Huasheng MD500 Arc Coating Machine | Greets Equipment India",
+              "seo_desc": "Explore the mid-sized Huasheng MD500 arc coating machine in India for serial cutting-tool production and durable PVD coatings on precision parts."
             },
             {
               "id": "md800",
@@ -3020,7 +3090,9 @@
               "url": "https://www.hscoat.com/aip-coating-equipment/",
               "k": "pvd arc aip tialn inserts drills end mills md800 md800 plus turnkey hobs",
               "series_desc": "Arc ion plating range for cutting tool production, using Huasheng's lateral etching and multi arc ion plating. Four sizes from MD200 up to MD1500.",
-              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch."
+              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch.",
+              "seo_title": "Huasheng MD800 Arc Coating Machine | Greets Equipment India",
+              "seo_desc": "Explore the Huasheng MD800 arc coating machine in India for high-rate industrial tooling coatings and durable PVD coatings on precision components."
             },
             {
               "id": "md1500",
@@ -3210,7 +3282,9 @@
               "url": "https://www.hscoat.com/aip-coating-equipment/",
               "k": "md1500 arc vertical hobs gear cutting tools 1000kg high capacity",
               "series_desc": "Arc ion plating range for cutting tool production, using Huasheng's lateral etching and multi arc ion plating. Four sizes from MD200 up to MD1500.",
-              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch."
+              "typical_applications": "Inserts, end mills, drills. MD800 PLUS sits at the centre of the turnkey coating plant. MD1500 is the production machine for gear cutting tools - 72 hobbing tools and 1000 kg per batch.",
+              "seo_title": "Huasheng MD1500 High Capacity Vertical Arc Coater India",
+              "seo_desc": "Explore the Huasheng MD1500 high-capacity vertical arc coater in India for industrial PVD treatment of large components, hobs and gear cutting tools."
             },
             {
               "id": "hd500",
@@ -3300,7 +3374,9 @@
               "url": "https://www.hscoat.com/hybrid-coating-equipment/",
               "k": "hd500 hybrid hipims arc low friction titanium stainless",
               "series_desc": "Hybrid platform combining high-ionisation sputtering with arc processes.",
-              "typical_applications": "Hard-to-machine materials such as stainless steel and titanium alloys."
+              "typical_applications": "Hard-to-machine materials such as stainless steel and titanium alloys.",
+              "seo_title": "Huasheng HD500 Hybrid Arc HiPIMS Coater | Greets Equipment",
+              "seo_desc": "Explore the Huasheng HD500 hybrid arc and HiPIMS machine in India for precision PVD coating and durable finishes on stainless steel and titanium."
             },
             {
               "id": "hd800",
@@ -3390,7 +3466,9 @@
               "url": "https://www.hscoat.com/hybrid-coating-equipment/",
               "k": "hd800 hybrid hipims arc smooth droplet free aerospace",
               "series_desc": "Hybrid platform combining high-ionisation sputtering with arc processes.",
-              "typical_applications": "Hard-to-machine materials such as stainless steel and titanium alloys."
+              "typical_applications": "Hard-to-machine materials such as stainless steel and titanium alloys.",
+              "seo_title": "Huasheng HD800 Hybrid Arc HiPIMS Coating Machine | Greets",
+              "seo_desc": "Explore the Huasheng HD800 high-capacity hybrid arc and HiPIMS machine in India for precise PVD deposition and durable coatings on industrial parts."
             },
             {
               "id": "wcc800",
@@ -3469,7 +3547,9 @@
               "url": "https://www.hscoat.com/hipims-coating-equipment/",
               "k": "wcc800 wcc hipims sputtering wc c tialn low friction medical",
               "series_desc": "Universal wear-resistant coating system using DC + HiPIMS magnetron sputtering.",
-              "typical_applications": "Components and tools, medical instruments, WC/C and TiAlN coatings."
+              "typical_applications": "Components and tools, medical instruments, WC/C and TiAlN coatings.",
+              "seo_title": "Huasheng WCC800 DC HiPIMS Magnetron Sputtering Machine India",
+              "seo_desc": "Explore the Huasheng WCC800 DC and HiPIMS magnetron sputtering machine in India for precise, wear-resistant thin-film coatings on industrial parts."
             },
             {
               "id": "broach",
@@ -3546,7 +3626,9 @@
               "url": "https://www.hscoat.com/aip-coating-equipment/",
               "k": "broach coater tall chamber 2000mm 1000kg alcrsn altin tin",
               "series_desc": "Dedicated broach coating equipment with a tall chamber.",
-              "typical_applications": "Broaches and other long tools."
+              "typical_applications": "Broaches and other long tools.",
+              "seo_title": "Huasheng Broach Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng broach coating equipment in India for precision tooling. Ask about PVD systems with tall vacuum chambers for wear-resistant coatings."
             },
             {
               "id": "aip",
@@ -3570,7 +3652,9 @@
                 "Mould and die coating"
               ],
               "url": "https://www.hscoat.com/aip-coating-equipment/",
-              "k": "pvd tialn alcrn inserts drills end mills cutting tools arc"
+              "k": "pvd tialn alcrn inserts drills end mills cutting tools arc",
+              "seo_title": "Huasheng Arc Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng arc coating equipment in India for durable PVD surface finishes, including hard nitride coatings for industrial metal cutting tools."
             },
             {
               "id": "hipims",
@@ -3594,7 +3678,9 @@
                 "Component coating"
               ],
               "url": "https://www.hscoat.com/hipims-coating-equipment/",
-              "k": "pvd sputtering smooth hipims"
+              "k": "pvd sputtering smooth hipims",
+              "seo_title": "Huasheng HiPIMS Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng HiPIMS coating equipment in India for advanced surface treatment and dense, smooth industrial coatings. Get help selecting a system."
             },
             {
               "id": "hybrid",
@@ -3616,7 +3702,9 @@
                 "Multilayer tool and component coatings"
               ],
               "url": "https://www.hscoat.com/hybrid-coating-equipment/",
-              "k": "pvd arc sputtering multilayer hybrid"
+              "k": "pvd arc sputtering multilayer hybrid",
+              "seo_title": "Huasheng Hybrid Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng hybrid PVD coating equipment in India that combines arc deposition and magnetron sputtering in one chamber for durable finishes."
             },
             {
               "id": "decorative",
@@ -3637,9 +3725,12 @@
                 "Decorative PVD"
               ],
               "url": "https://www.hscoat.com/decorative-coating-equipment/",
-              "k": "colour gold black decorative sanitary"
+              "k": "colour gold black decorative sanitary",
+              "seo_title": "Huasheng Decorative Coating Equipment Systems | Greets India",
+              "seo_desc": "Explore Huasheng decorative coating equipment in India for durable PVD colour finishes on consumer products, metal fixtures and industrial components."
             }
-          ]
+          ],
+          "seo_desc": "Explore Huasheng PVD coating systems in India for hard, wear-resistant industrial surface coatings on cutting tools, moulds and precision components."
         },
         {
           "id": "dlc",
@@ -3739,7 +3830,9 @@
               "url": "https://www.hscoat.com/ta-c-coating-equipment/",
               "k": "tc800plus tac dlc 6000hv aluminium non ferrous optical moulds",
               "series_desc": "ta-C diamond-like carbon. The -F version adds an S-shaped magnetic filter that blocks large particles.",
-              "typical_applications": "Micro drills, aluminium and copper machining, optical lens moulds, PCB drilling."
+              "typical_applications": "Micro drills, aluminium and copper machining, optical lens moulds, PCB drilling.",
+              "seo_title": "Huasheng TC800PLUS Ta-C Coating Machine | Greets Equipment",
+              "seo_desc": "Explore the Huasheng TC800PLUS ta-C coating machine in India for hard, low-friction diamond-like carbon coatings. Get guidance from Greets Equipment."
             },
             {
               "id": "tc800plus-f",
@@ -3829,7 +3922,9 @@
               "url": "https://www.hscoat.com/ta-c-coating-equipment/",
               "k": "tc800plus-f filtered arc tac filter s-shaped 6000hv pcb microdrills",
               "series_desc": "ta-C diamond-like carbon. The -F version adds an S-shaped magnetic filter that blocks large particles.",
-              "typical_applications": "Micro drills, aluminium and copper machining, optical lens moulds, PCB drilling."
+              "typical_applications": "Micro drills, aluminium and copper machining, optical lens moulds, PCB drilling.",
+              "seo_title": "Huasheng TC800PLUS-F Filtered Arc Ta-C Coating Machine India",
+              "seo_desc": "Explore the Huasheng TC800PLUS-F filtered arc ta-C coating machine in India. A magnetic filter blocks larger particles during precision deposition."
             },
             {
               "id": "dlc800",
@@ -3898,7 +3993,9 @@
               "short": "Compact DLC coating machine, Cr/WC/a-C:H coatings to 2500 HV below 200 C.",
               "desc": "The DLC800 is Huasheng's compact DLC coating machine. It combines magnetron sputtering with PECVD to deposit Cr, WC and a-C:H diamond-like carbon coatings of approximately 2500 HV below 200 °C, after SET plasma etching of the workpiece surface. The compact chamber suits small batch production.",
               "typical_applications": "Precision engineering: precision parts, shafts, bearing rings. Automotive: automotive components. Textile machinery: textile machinery parts. Battery manufacturing: lithium battery equipment parts.",
-              "k": "dlc800 dlc diamond-like carbon a-c:h wc cr pecvd magnetron sputtering precision parts shafts bearing rings textile battery"
+              "k": "dlc800 dlc diamond-like carbon a-c:h wc cr pecvd magnetron sputtering precision parts shafts bearing rings textile battery",
+              "seo_title": "DLC800 DLC Coating Machine | Huasheng India",
+              "seo_desc": "Explore the compact Huasheng DLC800 DLC coating machine for Cr, WC and a-C:H coatings up to 2500 HV at temperatures below 200°C. Get a quote in India."
             },
             {
               "id": "dlc1500",
@@ -3967,7 +4064,9 @@
               "short": "Industrial DLC coating machine, 2 m3 chamber and 1000 kg batch load.",
               "desc": "The DLC1500 is Huasheng's industrial DLC coating machine, built for volume production of automotive and electric vehicle components. It combines magnetron sputtering with PECVD to deposit Cr, WC and a-C:H diamond-like carbon coatings of approximately 2500 HV below 200 °C, in a 2 m³ chamber with a 1000 kg batch load.",
               "typical_applications": "Automotive and electric vehicles: automotive parts, new energy vehicle parts. Battery manufacturing: lithium battery equipment parts. Precision engineering: precision shafts, bearing parts, mechanical components. Textile machinery: textile machinery parts.",
-              "k": "dlc1500 dlc diamond-like carbon a-c:h wc cr pecvd magnetron sputtering automotive ev new energy vehicle battery shafts bearing textile"
+              "k": "dlc1500 dlc diamond-like carbon a-c:h wc cr pecvd magnetron sputtering automotive ev new energy vehicle battery shafts bearing textile",
+              "seo_title": "DLC1500 Industrial DLC Coating Machine | Huasheng",
+              "seo_desc": "Explore the Huasheng DLC1500 coating machine in India with a 2 m³ chamber and 1,000 kg batch capacity. Contact Greets Equipment for technical details."
             },
             {
               "id": "pecvd-dlc",
@@ -3990,7 +4089,9 @@
                 "Engineering component coating"
               ],
               "url": "https://www.hscoat.com/pecvd-dlc-coating-equipment/",
-              "k": "dlc low friction piston pin pecvd"
+              "k": "dlc low friction piston pin pecvd",
+              "seo_title": "Huasheng PECVD DLC Coating Equipment | Greets Equipment",
+              "seo_desc": "Explore Huasheng PECVD DLC coating equipment in India for hard, durable, low-friction diamond-like carbon coatings on precision industrial components."
             },
             {
               "id": "tac",
@@ -4013,9 +4114,13 @@
                 "High-wear components"
               ],
               "url": "https://www.hscoat.com/ta-c-coating-equipment/",
-              "k": "tac hydrogen-free carbon aluminium machining"
+              "k": "tac hydrogen-free carbon aluminium machining",
+              "seo_title": "Huasheng Ta-C Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng ta-C coating equipment in India for durable, hydrogen-free tetrahedral amorphous carbon coatings on precision industrial components."
             }
-          ]
+          ],
+          "seo_title": "DLC Coating Technology for Industrial Applications India",
+          "seo_desc": "Explore Huasheng DLC coating equipment in India for hard, low-friction diamond-like carbon coatings on industrial components and precision parts."
         },
         {
           "id": "diamond",
@@ -4170,7 +4275,9 @@
               "url": "https://www.hscoat.com/hfcvd-diamond-coating-equipment/",
               "k": "da600pro hfcvd diamond carbide graphite cfrp composites pcb ceramic woodworking alsi",
               "series_desc": "Hot filament CVD diamond coating with a parallel filament array for uniform temperature. Not related to CVA aluminizing.",
-              "typical_applications": "Graphite, composites, CFRP, PCB ceramic substrates, AlSi alloys (Si>12%), woodworking."
+              "typical_applications": "Graphite, composites, CFRP, PCB ceramic substrates, AlSi alloys (Si>12%), woodworking.",
+              "seo_title": "Huasheng DA600PRO HFCVD Diamond Coating Machine for India!",
+              "seo_desc": "Explore Huasheng DA600PRO HFCVD diamond coating machine in India for precise diamond film deposition on carbide tools and durable cutting surfaces."
             },
             {
               "id": "hfcvd",
@@ -4192,9 +4299,13 @@
                 "Carbide tool coating"
               ],
               "url": "https://www.hscoat.com/hfcvd-diamond-coating-equipment/",
-              "k": "diamond carbide graphite composites hfcvd"
+              "k": "diamond carbide graphite composites hfcvd",
+              "seo_title": "HFCVD Diamond Coating Equipment | Greets Equipment India",
+              "seo_desc": "Explore Huasheng HFCVD diamond coating equipment in India for depositing durable diamond films on carbide tools and improving surface performance."
             }
-          ]
+          ],
+          "seo_title": "Huasheng Diamond Coating Equipment & Machines | Greets",
+          "seo_desc": "Explore Huasheng diamond coating equipment in India, including hot-filament CVD systems for depositing durable diamond films on carbide cutting tools."
         },
         {
           "id": "decorative",
@@ -4293,7 +4404,9 @@
               "k": "deco deco-h decorative hipims watches jewellery gold rose gold luxury",
               "series": "DECO H",
               "series_desc": "Multi arc plus magnetron sputtering plus HIPIMS. The flagship of the decorative range.",
-              "typical_applications": "High-end bathroom and hardware, 3C digital, watches, jewellery, luxury goods, eyeglass frames, automotive trim."
+              "typical_applications": "High-end bathroom and hardware, 3C digital, watches, jewellery, luxury goods, eyeglass frames, automotive trim.",
+              "seo_title": "Huasheng DECO H Multi-Arc HiPIMS System | Greets Equipment",
+              "seo_desc": "Explore Huasheng DECO H multi-arc and HiPIMS coating equipment in India for durable decorative PVD finishes with a wide range of surface colours."
             },
             {
               "id": "deco-a",
@@ -4381,7 +4494,9 @@
               "k": "deco-a architectural panels large chamber sanitary fittings multi arc hardware",
               "series": "DECO A",
               "series_desc": "Multi arc ion plating. Includes the largest chambers in the decorative range, up to DECO2600A.",
-              "typical_applications": "Volume decorative coating where the largest batch size matters."
+              "typical_applications": "Volume decorative coating where the largest batch size matters.",
+              "seo_title": "Huasheng DECO A Multi-Arc Coating System | Greets India",
+              "seo_desc": "Explore the Huasheng DECO A multi-arc system in India for high-volume decorative coating of architectural panels, sanitary fittings and hardware."
             },
             {
               "id": "deco-b",
@@ -4469,7 +4584,9 @@
               "k": "deco-b dark series black gunmetal pvd electronics automotive trim",
               "series": "DECO B",
               "series_desc": "Multi arc plus magnetron sputtering, set up for the dark colour series.",
-              "typical_applications": "Watches, phone casings, eyewear, dark-finish hardware."
+              "typical_applications": "Watches, phone casings, eyewear, dark-finish hardware.",
+              "seo_title": "Huasheng DECO B Dark Color PVD Coating System | Greets India",
+              "seo_desc": "Explore the Huasheng DECO B multi-arc and magnetron system in India for black, gunmetal and dark finishes on watches, eyewear and premium hardware."
             },
             {
               "id": "deco-g",
@@ -4556,7 +4673,9 @@
               "k": "deco-g real gold 18k 24k jewellery watchcases luxury precious metal",
               "series": "DECO G",
               "series_desc": "Multi arc plus magnetron sputtering with a real gold furnace.",
-              "typical_applications": "Jewellery, watch cases and bracelets, gold-finish hardware."
+              "typical_applications": "Jewellery, watch cases and bracelets, gold-finish hardware.",
+              "seo_title": "Huasheng DECO G Real Gold PVD Coating System | Greets India",
+              "seo_desc": "Explore the Huasheng DECO G multi-arc PVD system in India for real 18K, 24K and rose gold finishes on jewellery, watch cases and gold-finish hardware."
             },
             {
               "id": "af-series",
@@ -4645,9 +4764,13 @@
               "k": "af anti fingerprint touchscreen display glass oleophobic hydrophobic",
               "series": "AF",
               "series_desc": "Magnetron sputtering plus evaporation, for anti-fingerprint coatings.",
-              "typical_applications": "Anti-fingerprint top layers over decorative coatings."
+              "typical_applications": "Anti-fingerprint top layers over decorative coatings.",
+              "seo_title": "Huasheng AF Anti-Fingerprint Coating System | Greets India",
+              "seo_desc": "Explore Huasheng AF anti-fingerprint coating equipment in India for smooth surfaces that resist fingerprints and smudges. Ask about configurations."
             }
-          ]
+          ],
+          "seo_title": "Decorative PVD Coating Solutions for Indian Industry Use",
+          "seo_desc": "Explore Huasheng decorative PVD coating equipment in India for attractive, protective finishes on jewellery, architectural panels and metal hardware."
         },
         {
           "id": "optical",
@@ -4726,7 +4849,9 @@
               "k": "opt-t thermal evaporation aluminium silver mirrors reflectors optical",
               "series": "OPT",
               "series_desc": "Evaporation coating in two versions. OPT-T is thermal evaporation, OPT-E is electron beam.",
-              "typical_applications": "OPT-T for plastic decorative parts."
+              "typical_applications": "OPT-T for plastic decorative parts.",
+              "seo_title": "Huasheng OPT-T Optical Coating Equipment | Greets India",
+              "seo_desc": "Explore Huasheng OPT-T thermal evaporation equipment in India for precision optical coatings using aluminium, nickel-chromium and silver source wires."
             },
             {
               "id": "opt-e",
@@ -4799,7 +4924,9 @@
               "k": "opt-e opt e optical coating electron beam evaporation e-beam anti-reflection filter glass quartz silicon wafers",
               "series": "OPT",
               "series_desc": "Evaporation coating in two versions. OPT-T is thermal evaporation, OPT-E is electron beam.",
-              "typical_applications": "OPT-E for glass, quartz, silicon wafers and ceramics."
+              "typical_applications": "OPT-E for glass, quartz, silicon wafers and ceramics.",
+              "seo_title": "Huasheng OPT-E Electron Beam Evaporation Coater | Greets",
+              "seo_desc": "Explore Huasheng OPT-E electron beam evaporation equipment in India for precise anti-reflection and filter coatings on precision optical components."
             },
             {
               "id": "sputter-optical",
@@ -4846,9 +4973,13 @@
               "k": "sputter-optical magnetron sputtering coating powder diamond metal ceramic powder metallurgy diamond tool manufacture",
               "series": "OPT",
               "series_desc": "Magnetron sputtering for coating powder rather than parts.",
-              "typical_applications": "Powder metallurgy, diamond tool manufacture."
+              "typical_applications": "Powder metallurgy, diamond tool manufacture.",
+              "seo_title": "Magnetron Sputtering Powder Coating Systems | Greets India",
+              "seo_desc": "Explore Huasheng magnetron sputtering equipment for applying metal coatings to diamond, metal and ceramic powders. Get technical support in India."
             }
-          ]
+          ],
+          "seo_title": "Optical Coating Equipment & Machines Manufacturer | Huasheng",
+          "seo_desc": "Explore Huasheng optical coating equipment in India for precision films using thermal evaporation, electron beam evaporation and magnetron sputtering."
         },
         {
           "id": "cvd",
@@ -4876,7 +5007,9 @@
                 "Turning insert coating"
               ],
               "url": "https://www.hscoat.com/cvd-coating-systems/",
-              "k": "cvd inserts turning"
+              "k": "cvd inserts turning",
+              "seo_title": "Huasheng CVD Coating Systems for Industry | Greets India",
+              "seo_desc": "Explore Huasheng CVD coating systems in India for thick, durable and wear-resistant industrial coatings applied through chemical vapour deposition."
             },
             {
               "id": "cva",
@@ -4894,9 +5027,13 @@
                 "Turbine and hot-section parts"
               ],
               "url": "https://www.hscoat.com/cva-aluminizing-systems/",
-              "k": "aluminide turbine oxidation cva"
+              "k": "aluminide turbine oxidation cva",
+              "seo_title": "Huasheng CVA Aluminizing Systems | Greets Equipment India",
+              "seo_desc": "Explore Huasheng CVA aluminizing systems in India for applying heat-resistant aluminide coatings to industrial parts exposed to high temperatures."
             }
-          ]
+          ],
+          "seo_title": "Huasheng CVD Coating Equipment & Systems | Greets Equipment",
+          "seo_desc": "Explore Huasheng CVD and CVA coating equipment in India for wear-resistant surfaces and high-temperature parts. Ask Greets Equipment about options."
         },
         {
           "id": "turnkey",
@@ -4980,9 +5117,13 @@
               "k": "turnkey plant job shop coating centre md800 md800 plus",
               "family": "Turnkey",
               "family_desc": "Huasheng Turnkey Coating Centres provide complete in-house coating plants encompassing incoming tool ultrasonic cleaning, MD800 PLUS coating coater, target and liner sandblasting maintenance, water purification, air compression, and metallurgical quality control instruments.",
-              "typical_applications": "Turnkey in-house coating plants for tool regrinding shops and cutting tool manufacturers."
+              "typical_applications": "Turnkey in-house coating plants for tool regrinding shops and cutting tool manufacturers.",
+              "seo_title": "Huasheng MD800 Turnkey Coating Centre | Greets Equipment",
+              "seo_desc": "Explore the Huasheng MD800 turnkey PVD coating centre in India for in-house tool coating, surface preparation and integrated process quality control."
             }
-          ]
+          ],
+          "seo_title": "Huasheng Turnkey Coating Systems | Greets Equipment India",
+          "seo_desc": "Explore Huasheng turnkey coating plants in India with vacuum coating equipment, parts cleaning, utilities and quality control for in-house production."
         },
         {
           "id": "ltmc",
@@ -4991,8 +5132,8 @@
           "name": "LTMC coating equipment",
           "sub": "Low temperature metal ceramic coating for components",
           "desc": "Low temperature metal ceramic coating below 150 °C for engine, bearing, gear and turbine components. Huasheng's LTMC range is its component coating range, used on piston rings, camshafts, gears, bearings, turbine blades and artificial joints.",
-          "seo_title": "LTMC Coating Equipment Range – Huasheng | Greets Equipment India",
-          "seo_desc": "Low temperature metal ceramic coating below 150 C for engine, bearing, gear and turbine components. Authorised dealer in India: technical proposal, supply, installation and maintenance support.",
+          "seo_title": "LTMC Low Temperature Metal Ceramic Coating | Huasheng",
+          "seo_desc": "Explore Huasheng LTMC technology in India for low-temperature metal ceramic coating below 150°C on engines, bearings, gears and turbine components.",
           "machines": [
             {
               "id": "ltmc-machine",
@@ -5058,11 +5199,14 @@
               "short": "1200 x 1100 x 550 mm treatment area, 3000 kg load, 150 C maximum.",
               "desc": "The LTMC is Huasheng's low temperature metal ceramic coating machine for components. Using low temperature plasma CVD (PCVD) at 150 °C maximum, it forms a ceramic composite layer as silicon, boron and nitrogen diffuse into the surface of steel, titanium alloys, aluminium alloys and cemented carbide. The electrode shape can be adjusted to treat internal bores as well as external surfaces.",
               "typical_applications": "Engine and powertrain: cylinder liners, piston rings, camshafts, rocker arms, turbochargers. Tools and dies: carbide cutting tools, moulds, thread rolling dies. Bearings and gears: bearings, bearing rings, gears. Oil and gas, fasteners: drilling tool joints, screws. Gas turbines: bladed discs, gas turbine blades. Medical and robotics: artificial joints, robotic joints.",
-              "k": "ltmc low temperature metal ceramic pcvd plasma cvd silicon boron nitrogen piston rings camshafts gears bearings turbine blades artificial joints"
+              "k": "ltmc low temperature metal ceramic pcvd plasma cvd silicon boron nitrogen piston rings camshafts gears bearings turbine blades artificial joints",
+              "seo_title": "LTMC Coating Machine | Low Temperature Coating",
+              "seo_desc": "Explore Huasheng LTMC equipment in India for low-temperature metal ceramic coating of industrial parts. Ask Greets Equipment for specs and pricing."
             }
           ]
         }
-      ]
+      ],
+      "seo_desc": "Explore Huasheng PVD, DLC, diamond and optical coating equipment from Greets Equipment, an authorised dealer in India offering turnkey solutions."
     }
   ];
 
