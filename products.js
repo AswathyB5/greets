@@ -2176,7 +2176,7 @@
               ],
               "name": "2CRD Series Single-chamber precision cleaning under vacuum",
               "short": "Cleaning and vacuum drying in one chamber.",
-              "desc": "The 2CRD is Novatec's aqueous one-chamber vacuum cleaning system. It combines ultrasonic frequencies with vacuum processes and flexible cleaning, rinsing and drying steps in one compact chamber with a rotating basket. It is especially suited to blind and tapped holes, porous-coated surfaces and complex parts carrying polishing pastes and oils, including medical implants between production steps. Standard range: 2CRD-100, 200, 400 and 800, each static or -ROT with rotation and tilting.",
+              "desc": "The 2CRD is Novatec's one-chamber vacuum cleaning system. It combines ultrasonic frequencies with vacuum processes and flexible cleaning, rinsing and drying steps in one compact chamber with a rotating basket. It is especially suited to blind and tapped holes, porous-coated surfaces and complex parts carrying polishing pastes and oils, including medical implants between production steps. Standard range: 2CRD-100, 200, 400 and 800, each static or -ROT with rotation and tilting.",
               "process": [
                 "Blind and tapped holes",
                 "Porous coated surfaces",

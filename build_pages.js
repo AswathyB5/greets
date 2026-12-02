@@ -431,6 +431,7 @@ const sitemapUrls = [
   { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'weekly' },
   { loc: `${SITE_URL}/contact`, priority: '0.8', changefreq: 'monthly' },
   { loc: `${SITE_URL}/blog`, priority: '0.8', changefreq: 'weekly' },
+  { loc: `${SITE_URL}/privacy`, priority: '0.3', changefreq: 'yearly' },
   ...blogSlugs.map((slug) => ({ loc: `${SITE_URL}/${slug}/`, priority: '0.8', changefreq: 'monthly' })),
 ];
 
@@ -801,18 +802,6 @@ CATALOG.forEach(b => {
           { "@type": "ListItem", "position": 3, "name": c.name, "item": `${SITE_URL}/${b.id}/${c.id}/` },
           { "@type": "ListItem", "position": 4, "name": m.name, "item": machineUrl }
         ]
-      };
-
-      const productSchema = {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": `${b.name} ${m.name}`,
-        "description": m.desc || m.short,
-        "image": mPhotoUrl || undefined,
-        "brand": {
-          "@type": "Brand",
-          "name": b.full || b.name
-        }
       };
 
       const generateMachineHtml = (rootRel) => {
@@ -1186,9 +1175,6 @@ CATALOG.forEach(b => {
   
   <script type="application/ld+json">
   ${JSON.stringify(mBreadcrumbs)}
-  </script>
-  <script type="application/ld+json">
-  ${JSON.stringify(productSchema)}
   </script>
 </head>
 <body class="page-enter">
