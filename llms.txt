@@ -1,0 +1,56 @@
+# Greets Equipment
+
+> Greets Equipment (Bangalore, India) is the authorised Indian dealer for three manufacturers: BMI (vacuum heat treatment furnaces), Novatec (ultrasonic and precision cleaning systems, including medical implant lines) and Huasheng (PVD, DLC, diamond, optical and decorative coating machines). Machines are quote-only; contact the team for pricing and configuration.
+
+## Main pages
+
+- [Home](https://www.greetsequipment.com/): Overview of all three equipment lines
+- [Contact](https://www.greetsequipment.com/contact): Enquiry form, email and phone numbers
+- [Blog](https://www.greetsequipment.com/blog): Buying guides and technical articles
+- [Privacy](https://www.greetsequipment.com/privacy): Privacy policy
+
+## Guides
+
+- [Medical implant cleaning machine in India](https://www.greetsequipment.com/medical-implant-cleaning-machine-india/): Cleaning, passivation, electropolishing and inspection for implants (Novatec)
+- [Vacuum heat treatment furnace in India](https://www.greetsequipment.com/vacuum-heat-treatment-furnace-india/): BMI models, gas and oil quenching, temperatures, buying considerations
+- [PVD coating plant in India](https://www.greetsequipment.com/pvd-coating-plant-india/): Machines, cleaning, heat treatment, utilities and equipment selection
+
+## BMI - vacuum heat treatment furnaces
+
+- [BMI overview](https://www.greetsequipment.com/bmi/)
+- [Gas quenching furnaces](https://www.greetsequipment.com/bmi/gas-quenching/)
+- [Vacuum brazing furnaces](https://www.greetsequipment.com/bmi/vacuum-brazing-furnace/)
+- [Oil quenching furnaces](https://www.greetsequipment.com/bmi/oil-quenching/)
+- [Low temperature (tempering) furnaces](https://www.greetsequipment.com/bmi/low-temperature/)
+- [Thermochemical: carburizing, nitriding, sub-zero](https://www.greetsequipment.com/bmi/thermochemical/)
+
+## Novatec - industrial and precision cleaning
+
+- [Novatec overview](https://www.greetsequipment.com/novatec/)
+- [Medical implant cleaning lines](https://www.greetsequipment.com/novatec/medical-implants/)
+- [Pluritank ultrasonic cleaning line](https://www.greetsequipment.com/novatec/pluritank-ultrasonic-cleaning-line/)
+- [Pre-treatment line for PVD coating](https://www.greetsequipment.com/novatec/pluritank-pre-treatment-line-for-pvd-coating/)
+- [2CRD single-chamber vacuum cleaning](https://www.greetsequipment.com/novatec/2crd-series-single-chamber-precision-cleaning-under-vacuum/)
+- [Cleanroom cleaning line](https://www.greetsequipment.com/novatec/cleanroom-cleaning-line/)
+- [Electropolishing line](https://www.greetsequipment.com/novatec/electropolishing-line-ep/)
+- [Components: ultrasonic generators and transducers](https://www.greetsequipment.com/novatec/components/)
+
+## Huasheng - coating equipment
+
+- [Huasheng overview](https://www.greetsequipment.com/huasheng/)
+- [PVD coating machines (arc, HiPIMS, hybrid)](https://www.greetsequipment.com/huasheng/pvd/)
+- [DLC and ta-C coating machines](https://www.greetsequipment.com/huasheng/dlc/)
+- [Diamond (HFCVD) coating machines](https://www.greetsequipment.com/huasheng/diamond/)
+- [Decorative coating systems](https://www.greetsequipment.com/huasheng/decorative/)
+- [Optical coating equipment](https://www.greetsequipment.com/huasheng/optical/)
+- [CVD coating systems](https://www.greetsequipment.com/huasheng/cvd/)
+- [Turnkey coating centres](https://www.greetsequipment.com/huasheng/turnkey/)
+
+## Contact
+
+- Email: enquiry-equipment@greets.co.in
+- Phone: +91 98233 86558, +91 94298 75547, +91 98714 08194
+
+## Optional
+
+- [Sitemap (all product pages)](https://www.greetsequipment.com/sitemap.xml)
