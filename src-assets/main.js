@@ -305,21 +305,58 @@ document.addEventListener('DOMContentLoaded', () => {
       statusEl.hidden = false;
     };
 
+    const PRODUCT_STORAGE_KEY = 'greets_product_of_interest';
     const urlParams = new URLSearchParams(window.location.search);
-    const paramPage = urlParams.get('page') || urlParams.get('product') || '';
+    const rawProduct = (urlParams.get('product') || urlParams.get('page') || '').trim();
+    let storedProduct = '';
+    try { storedProduct = (window.sessionStorage.getItem(PRODUCT_STORAGE_KEY) || '').trim(); } catch (err) {}
+    const paramProduct = rawProduct || storedProduct;
+    const paramPage = paramProduct;
     const paramCat = urlParams.get('category') || urlParams.get('cat') || '';
     const paramBrand = urlParams.get('brand') || '';
     const paramSource = urlParams.get('source') || '';
 
+    const syncProductQueryParam = (val) => {
+      try {
+        const u = new URL(window.location.href);
+        if (val && u.searchParams.get('product') !== val) {
+          u.searchParams.set('product', val);
+          window.history.replaceState(null, '', u.toString());
+        }
+      } catch (err) {}
+    };
+
+    const elProductOfInterest = contactForm.querySelector('#product_of_interest');
     const elEnquiryPage = contactForm.querySelector('#enquiry_page');
     const elEnquiryCat = contactForm.querySelector('#enquiry_category');
     const elEnquiryBrand = contactForm.querySelector('#enquiry_brand');
     const elPageSource = contactForm.querySelector('#page_source');
 
-    if (paramPage && elEnquiryPage) elEnquiryPage.value = paramPage;
+    if (paramProduct) {
+      try { window.sessionStorage.setItem(PRODUCT_STORAGE_KEY, paramProduct); } catch (err) {}
+      syncProductQueryParam(paramProduct);
+      if (elProductOfInterest && !elProductOfInterest.value.trim()) {
+        elProductOfInterest.value = paramProduct;
+      }
+      if (elEnquiryPage) elEnquiryPage.value = paramProduct;
+    }
     if (paramCat && elEnquiryCat) elEnquiryCat.value = paramCat;
     if (paramBrand && elEnquiryBrand) elEnquiryBrand.value = paramBrand;
-    if (elPageSource) elPageSource.value = paramPage || paramCat || paramSource || '';
+    if (elPageSource) elPageSource.value = paramProduct || paramCat || paramSource || '';
+
+    if (elProductOfInterest) {
+      const keepProductSynced = () => {
+        const val = elProductOfInterest.value.trim();
+        if (val) {
+          try { window.sessionStorage.setItem(PRODUCT_STORAGE_KEY, val); } catch (err) {}
+          syncProductQueryParam(val);
+          if (elEnquiryPage) elEnquiryPage.value = val;
+          if (elPageSource) elPageSource.value = val;
+        }
+      };
+      elProductOfInterest.addEventListener('change', keepProductSynced);
+      elProductOfInterest.addEventListener('blur', keepProductSynced);
+    }
 
     const elDetails = contactForm.querySelector('#details');
     if (elDetails && paramPage && !elDetails.value.trim()) {
@@ -341,7 +378,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'Email: ' + (p.email || ''),
       'Phone: ' + (p.phone || 'N/A'),
       'Process: ' + (p.process || 'N/A'),
-      'Enquiry Page: ' + (p.enquiry_page || p.page_source || 'Website general'),
+      'Product of Interest: ' + (p.product_of_interest || p.enquiry_page || p.page_source || 'N/A'),
       'Category: ' + (p.enquiry_category || 'N/A'),
       'Brand: ' + (p.enquiry_brand || 'N/A'),
       'City: ' + (p.city || 'N/A'),
@@ -461,6 +498,9 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       if (data.process && data.process !== 'Not sure yet') {
         rows.push(`<div class="greets-modal-info-row"><span class="greets-modal-info-label">Process / Equipment:</span><span class="greets-modal-info-value">${data.process}</span></div>`);
+      }
+      if (data.product_of_interest) {
+        rows.push(`<div class="greets-modal-info-row"><span class="greets-modal-info-label">Product of Interest:</span><span class="greets-modal-info-value">${data.product_of_interest}</span></div>`);
       }
       if (data.city) {
         rows.push(`<div class="greets-modal-info-row"><span class="greets-modal-info-label">Location:</span><span class="greets-modal-info-value">${data.city}</span></div>`);
@@ -611,6 +651,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
+      if (name === 'product_of_interest') {
+        if (val && val.length > 250) {
+          setError(field, 'Product of Interest cannot exceed 250 characters');
+          return false;
+        }
+      }
+
       if (name === 'details') {
         if (val && val.length > 3000) {
           setError(field, 'Description cannot exceed 3,000 characters');
@@ -626,7 +673,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let isValid = true;
       let firstInvalid = null;
 
-      const fieldsToValidate = contactForm.querySelectorAll('#name, #email, #company, #phone, #process, #city, #details');
+      const fieldsToValidate = contactForm.querySelectorAll('#name, #email, #company, #phone, #process, #city, #product_of_interest, #details');
       fieldsToValidate.forEach((field) => {
         const fieldValid = validateField(field);
         if (!fieldValid) {
@@ -670,16 +717,21 @@ document.addEventListener('DOMContentLoaded', () => {
       const phone = get('phone');
       const process = get('process');
       const city = get('city');
+      const product_of_interest = get('product_of_interest');
       const details = get('details');
-      const enquiry_page = get('enquiry_page') || get('page_source');
+      const enquiry_page = product_of_interest || get('enquiry_page') || get('page_source');
       const enquiry_category = get('enquiry_category');
       const enquiry_brand = get('enquiry_brand');
       const page_source = get('page_source') || enquiry_page;
 
+      if (product_of_interest) {
+        syncProductQueryParam(product_of_interest);
+      }
+
       // Honeypot: pretend it worked, show popup, but send nothing.
       const honey = contactForm.querySelector('input[name="website"]') || contactForm.querySelector('input[name="botcheck"]');
       if (honey && honey.value) {
-        showConfirmationModal({ name, company, email, process, city, enquiry_page });
+        showConfirmationModal({ name, company, email, process, product_of_interest, city, enquiry_page });
         contactForm.reset();
         contactForm.querySelectorAll('.form-field').forEach(f => f.classList.remove('has-error'));
         return;
@@ -687,7 +739,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const payload = {
         access_key: WEB3FORMS_ACCESS_KEY,
-        subject: `New Equipment Enquiry: ${enquiry_page || process || 'General'} from ${name}${company ? ' (' + company + ')' : ''}`,
+        subject: `New Equipment Enquiry: ${product_of_interest || enquiry_page || process || 'General'} from ${name}${company ? ' (' + company + ')' : ''}`,
         from_name: 'Greets Equipment Website',
         replyto: email,
         name: name,
@@ -696,6 +748,7 @@ document.addEventListener('DOMContentLoaded', () => {
         phone: phone,
         process: process,
         city: city,
+        product_of_interest: product_of_interest || enquiry_page || '',
         details: details,
         enquiry_page: enquiry_page,
         enquiry_category: enquiry_category,
@@ -707,7 +760,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Email: ' + email,
           'Phone: ' + (phone || 'N/A'),
           'Process / Equipment: ' + (process || 'N/A'),
-          'Source Page / Product: ' + (enquiry_page || page_source || 'Website general'),
+          'Product of Interest: ' + (product_of_interest || enquiry_page || 'Not specified'),
           'Category: ' + (enquiry_category || 'N/A'),
           'Brand: ' + (enquiry_brand || 'N/A'),
           'City: ' + (city || 'N/A'),
@@ -721,7 +774,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Also keep a copy in the admin panel (Enquiries). It never blocks or breaks the
       // email sending above, and a "Try sending again" does not save the same enquiry twice.
-      const saveKey = JSON.stringify([name, email, phone, process, details, enquiry_page]);
+      const saveKey = JSON.stringify([name, email, phone, process, product_of_interest, details, enquiry_page]);
       if (saveKey !== lastSavedKey) {
         lastSavedKey = saveKey;
         const adminApi = (window.GREETS_CMS_API || '').replace(/\/$/, '');
@@ -730,7 +783,7 @@ document.addEventListener('DOMContentLoaded', () => {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             keepalive: true,
-            body: JSON.stringify({ name, company, email, phone, process, city, details, enquiry_page, enquiry_category, enquiry_brand, page_source })
+            body: JSON.stringify({ name, company, email, phone, process, city, product_of_interest, details, enquiry_page, enquiry_category, enquiry_brand, page_source })
           }).then((r) => { if (!r.ok) lastSavedKey = ''; }).catch(() => { lastSavedKey = ''; });
         } catch (err) {
           lastSavedKey = '';
@@ -758,7 +811,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // Show our popup modal matching the site design
-        showConfirmationModal({ name, company, email, process, city });
+        showConfirmationModal({ name, company, email, process, product_of_interest, city });
+        try { window.sessionStorage.removeItem(PRODUCT_STORAGE_KEY); } catch (err) {}
         contactForm.reset();
         contactForm.querySelectorAll('.form-field').forEach(f => f.classList.remove('has-error'));
       } catch (err) {

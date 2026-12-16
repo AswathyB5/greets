@@ -46,7 +46,8 @@ publicRouter.post('/enquiries', submitLimiter, async (req, res, next) => {
     if (Object.keys(errors).length) return res.status(400).json({ message: 'Please check the form.', errors });
 
     const process = field(body, 'process', 200);
-    const sourcePage = field(body, 'enquiry_page', 200) || field(body, 'page_source', 200);
+    const productOfInterest = field(body, 'product_of_interest', 200);
+    const sourcePage = field(body, 'enquiry_page', 200) || field(body, 'page_source', 200) || productOfInterest;
     const saved = await Enquiry.create({
       name,
       email,
@@ -54,7 +55,7 @@ publicRouter.post('/enquiries', submitLimiter, async (req, res, next) => {
       company: field(body, 'company', 150),
       city: field(body, 'city', 100),
       process,
-      product: sourcePage || process,
+      product: productOfInterest || sourcePage || process,
       message: field(body, 'details', 5000),
       category: field(body, 'enquiry_category', 200),
       brand: field(body, 'enquiry_brand', 100),

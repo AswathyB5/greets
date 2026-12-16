@@ -544,7 +544,7 @@ CATALOG.forEach(b => {
             </div>
           ` : ''}
           <div class="cta-row">
-            <a href="${root}contact.html" class="btn btn--primary btn--lg">
+            <a href="${root}contact.html?product=${encodeURIComponent(b.name + ' equipment range')}&brand=${encodeURIComponent(b.name)}" class="btn btn--primary btn--lg">
               <span>Enquire for ${esc(b.name)} in India</span>${SVG_ARROW}
             </a>
             <a href="${b.site}" target="_blank" rel="noopener" class="btn btn--ghost">
@@ -706,7 +706,7 @@ CATALOG.forEach(b => {
           ${c.sub ? `<p class="cat-subhead" style="font-size:1.02rem; font-weight:600; color:var(--lime, #02963C); margin:-0.25rem 0 0.75rem;">${esc(c.sub)}</p>` : ''}
           <p class="lede">${esc(c.desc)}</p>
           <div class="cta-row">
-            <a href="${root2}contact.html" class="btn btn--primary btn--lg">
+            <a href="${root2}contact.html?product=${encodeURIComponent(c.name)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}" class="btn btn--primary btn--lg">
               <span>Enquire about ${c.family ? esc(c.family) : (c.name.length > 30 ? 'this range' : esc(c.name))}</span>${SVG_ARROW}
             </a>
             ${c.url ? `<a class="btn btn--ghost" href="${c.url}" target="_blank" rel="noopener">
@@ -875,7 +875,7 @@ CATALOG.forEach(b => {
             <div class="ondemand">
               <b>Datasheet on request</b>
               <p>This machine is configured to your part specs and throughput. Contact Greets Equipment for technical proposal.</p>
-              <a href="${rootRel}contact.html" class="btn btn--primary btn--lg"><span>Enquire about this</span>${SVG_ARROW}</a>
+              <a href="${rootRel}contact.html?product=${encodeURIComponent(m.name)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}" class="btn btn--primary btn--lg"><span>Enquire about this</span>${SVG_ARROW}</a>
             </div>
           `;
         }
@@ -993,7 +993,7 @@ CATALOG.forEach(b => {
                   <tbody>
                     ${HUASHENG_COATING_TABLE.map(row => {
             const isCurrent = row.machineId === m.id || (row.model.toLowerCase() === m.name.toLowerCase()) || (m.name.toLowerCase().indexOf(row.model.toLowerCase()) === 0);
-            const enquireHref = `${rootRel}contact.html?page=${encodeURIComponent(row.model)}&category=${encodeURIComponent(row.cat)}&brand=Huasheng`;
+            const enquireHref = `${rootRel}contact.html?product=${encodeURIComponent(row.model)}&category=${encodeURIComponent(row.cat)}&brand=Huasheng`;
             return `
                         <tr${isCurrent ? ' class="row-current" style="background: rgba(2, 150, 60, 0.08); font-weight: 600;"' : ''}>
                           <td><span class="pill-orientation" style="font-weight:700;">${esc(row.series)}</span></td>
@@ -1056,7 +1056,7 @@ CATALOG.forEach(b => {
                   </thead>
                   <tbody>
                     ${m.models.map(mod => {
-            const enquireHref = `${rootRel}contact.html?page=${encodeURIComponent(m.name + ' - ' + mod.model)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}`;
+            const enquireHref = `${rootRel}contact.html?product=${encodeURIComponent(m.name + ' - ' + mod.model)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}`;
             if (isDeco) {
               return `
                           <tr>
@@ -1195,7 +1195,7 @@ CATALOG.forEach(b => {
             <h1>${esc(m.name)}</h1>
             <p class="lede">${esc(m.desc)}</p>
             <div class="cta-row">
-              <a href="${rootRel}contact.html?page=${encodeURIComponent(m.name)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}" class="btn btn--primary btn--lg">
+              <a href="${rootRel}contact.html?product=${encodeURIComponent(m.name)}&category=${encodeURIComponent(c.name)}&brand=${encodeURIComponent(b.name)}" class="btn btn--primary btn--lg">
                 <span>Enquire about this</span>${SVG_ARROW}
               </a>
               ${(m.url || c.url) ? `<a class="btn btn--ghost" href="${m.url || c.url}" target="_blank" rel="noopener">

@@ -22,10 +22,6 @@ RewriteRule ^index\.html$ / [R=301,L]
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+privacy\.html[\s?] [NC]
 RewriteRule ^privacy\.html$ /privacy [R=301,L]
 
-# 301 redirect every contact URL carrying a query string (?page=...&category=...&brand=...) to the clean /contact page
-RewriteCond %{QUERY_STRING} .
-RewriteRule ^contact(\.html)?/?$ /contact? [R=301,L]
-
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+contact\.html[\s?] [NC]
 RewriteRule ^contact\.html$ /contact [R=301,L]
 

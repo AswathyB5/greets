@@ -24,7 +24,7 @@ server {
         return 301 /privacy;
     }
     location = /contact.html {
-        return 301 /contact;
+        return 301 /contact$is_args$args;
     }
     location = /blog.html {
         return 301 /blog;

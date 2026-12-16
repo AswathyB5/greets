@@ -38,7 +38,7 @@ const oneLine = (s) => String(s || '').replace(/[\r\n]+/g, ' ').trim(); // no li
 function enquiryMail(e) {
   const rows = [
     ['Name', e.name], ['Company', e.company], ['Email', e.email], ['Phone', e.phone], ['City', e.city],
-    ['Interested in', e.process], ['From page', e.sourcePage || e.product], ['Brand', e.brand], ['Category', e.category], ['Message', e.message],
+    ['Interested in', e.process], ['Product of Interest', e.product || e.sourcePage], ['From page', e.sourcePage && e.sourcePage !== e.product ? e.sourcePage : ''], ['Brand', e.brand], ['Category', e.category], ['Message', e.message],
   ].filter(([, v]) => v);
   const text = rows.map(([k, v]) => `${k}: ${v}`).join('\n');
   const html = `<table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px;border-collapse:collapse">${rows

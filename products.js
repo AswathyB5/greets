@@ -5560,7 +5560,7 @@
       specs = '<div class="ondemand">' +
         '<b>Datasheet on request</b>' +
         '<p>This machine is configured to your part specs and throughput. Contact Greets Equipment for technical proposal.</p>' +
-        enquire(b.id, m.name + " datasheet", "Enquire about this") +
+        enquire(b.id, m.name, "Enquire about this") +
         '</div>';
     }
 
@@ -5911,13 +5911,25 @@
       }
 
       if (pending) {
+        try {
+          window.sessionStorage.setItem("greets_product_of_interest", pending.l);
+          var urlObj = new URL(window.location.href);
+          urlObj.searchParams.set("product", pending.l);
+          window.history.replaceState(null, "", urlObj.toString());
+        } catch (e) {}
         var f = document.getElementById("enquiry-form");
         if (!f) f = document.getElementById("enquiry");
         if (f) {
           var pSelect = f.querySelector("select[name='process']") || f.querySelector("#process");
           if (pSelect) pSelect.value = pending.p;
-          var msgInput = f.querySelector("textarea[name='msg']") || f.querySelector("textarea[name='details']") || f.querySelector("#msg");
-          if (msgInput && !msgInput.value) msgInput.value = "Enquiry about: " + pending.l + "\n";
+          var poiInput = f.querySelector("#product_of_interest") || f.querySelector("input[name='product_of_interest']");
+          if (poiInput) poiInput.value = pending.l;
+          var eqPage = f.querySelector("#enquiry_page");
+          if (eqPage) eqPage.value = pending.l;
+          var pgSrc = f.querySelector("#page_source");
+          if (pgSrc) pgSrc.value = pending.l;
+          var msgInput = f.querySelector("textarea[name='msg']") || f.querySelector("textarea[name='details']") || f.querySelector("#details") || f.querySelector("#msg");
+          if (msgInput && !msgInput.value) msgInput.placeholder = "Enquiry for " + pending.l + ". Please mention component types, materials, batch volume...";
         }
         pending = null;
       }
